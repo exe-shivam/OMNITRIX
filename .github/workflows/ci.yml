@@ -1,0 +1,29 @@
+name: OMNITRIX CI
+
+on:
+  pull_request:
+    branches: [main, develop]
+  push:
+    branches: [main, develop]
+
+jobs:
+  validate-ecosystem:
+    name: Validate Ecosystem & Configs
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON configs
+        run: |
+          python3 -c "
+          import json, glob
+          for path in glob.glob('.agents/**/*.json', recursive=True):
+              with open(path) as f:
+                  json.load(f)
+              print('Valid JSON:', path)
+          "
+      - name: Check for accidental .env files
+        run: |
+          if git ls-files | grep -E '^\.env(\.local)?$'; then
+            echo "ERROR: .env file tracked in git!"
+            exit 1
+          fi

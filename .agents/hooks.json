@@ -1,0 +1,25 @@
+{
+  "omnitrix-session-check": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./.agents/scripts/session-start-check.sh",
+        "timeout": 5
+      }
+    ]
+  },
+  "omnitrix-safety-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "./.agents/scripts/pre-command-guard.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
