@@ -5,10 +5,11 @@
 | Server | Transport | Config Location | Status | Verified Tools |
 | :--- | :--- | :--- | :--- | :--- |
 | **vercel-plugin_vercel** | Plugin MCP | `~/.gemini/config/plugins/vercel-plugin` | **WORKING** (loaded) | `list_projects`, `list_deployments`, `search_vercel_documentation`, etc. |
+| **supabase_mcp** | Plugin MCP | `~/.gemini/config/plugins/supabase` | **WORKING** (verified) | `list_organizations` (`Shivam's Org`), `list_projects`, `apply_migration`, `execute_sql`, etc. |
 | **chrome_devtools** | Built-in MCP | `~/.gemini/antigravity/mcp/chrome_devtools` | **INSTALLED** (built-in) | `click`, `evaluate_script`, `get_console_message`, `get_network_request`, etc. |
 | **context7** | Stdio (`npx -y @upstash/context7-mcp@latest`) | `~/.gemini/config/mcp_config.json` | **CONFIGURED & TESTED** | `resolve-library-id`, `query-docs` |
 | **playwright** | Stdio (`npx -y @playwright/mcp@latest`) | `~/.gemini/config/mcp_config.json` | **CONFIGURED & TESTED** | 25 browser automation tools (`browser_navigate`, `browser_snapshot`, etc.) |
-| **mobbin_mobbin** | Plugin MCP | `~/.gemini/config/plugins/mobbin` | **NEEDS AUTHENTICATION** | Waiting on user sign-in via Mobbin plugin card |
+| **mobbin_mobbin** | Plugin MCP | `~/.gemini/config/plugins/mobbin` | **BLOCKED (Paid Plan Required)** | Authenticated; MCP tool calls require a Mobbin paid plan |
 
 ## 2. Official Marketplace Plugins Recommended for Installation
 Install via Antigravity Marketplace (one-click cards provided in final report):
