@@ -6,6 +6,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | **vercel-plugin_vercel** | Plugin MCP | `~/.gemini/config/plugins/vercel-plugin` | **WORKING** (loaded) | `list_projects`, `list_deployments`, `search_vercel_documentation`, etc. |
 | **supabase_mcp** | Plugin MCP | `~/.gemini/config/plugins/supabase` | **WORKING** (verified) | `list_organizations` (`Shivam's Org`), `list_projects`, `apply_migration`, `execute_sql`, etc. |
+| **figma_figma** | Plugin MCP | `~/.gemini/config/plugins/figma` | **WORKING** (verified) | `whoami` (`Shivam`, `Shivam Kumar's team`), `get_design_context`, `use_figma`, `generate_diagram`, etc. |
 | **chrome_devtools** | Built-in MCP | `~/.gemini/antigravity/mcp/chrome_devtools` | **INSTALLED** (built-in) | `click`, `evaluate_script`, `get_console_message`, `get_network_request`, etc. |
 | **context7** | Stdio (`npx -y @upstash/context7-mcp@latest`) | `~/.gemini/config/mcp_config.json` | **CONFIGURED & TESTED** | `resolve-library-id`, `query-docs` |
 | **playwright** | Stdio (`npx -y @playwright/mcp@latest`) | `~/.gemini/config/mcp_config.json` | **CONFIGURED & TESTED** | 25 browser automation tools (`browser_navigate`, `browser_snapshot`, etc.) |
